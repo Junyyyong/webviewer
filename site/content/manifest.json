@@ -1,13 +1,14 @@
 {
   "version": 1,
-  "published_at": "2026-12-12T14:12:22.216815+00:00",
+  "published_at": "2026-12-12T14:19:39.689868+00:00",
   "mind_path": null,
   "mind_parts": [
-    "media/targets-0cca6efb12fbb3c8.mindpart",
+    "media/targets-394cfb6e7e61ef18268a.mindpart",
+    "media/targets-570f44b4c7053cbbe0da.mindpart",
     "media/targets-original-1.mindpart",
-    "media/targets-taptoten-not-bad-2775899392f5.mindpart"
+    "media/targets-e5f306f8410a9f6408e0.mindpart"
   ],
-  "mind_sha256": "1379a94167f2691664899c972ed848e284a378b9d8b85dfc8ea9e787ded821fb",
+  "mind_sha256": "f2f32c5bfbcd09908db45861bb319166d28054c57f942e48d3e78f72ac14ed06",
   "targets": [
     {
       "id": "a46a57ca-530f-4832-8e39-d3dc6ff76125",
@@ -528,6 +529,36 @@
       "mind_index": 51,
       "created_at": "2026-12-12T14:12:22.216815+00:00",
       "thumbnail_path": "media/thumbnails/taptoten-not-bad.jpg"
+    },
+    {
+      "id": "taptotest-try-again",
+      "name": "TAPtoTEST – Try Again",
+      "image_path": "media/images/taptotest-try-again.png",
+      "video_path": "media/videos/taptotest-try-again.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-try-again.jpg",
+      "aspect": 1.0,
+      "mind_index": 52,
+      "created_at": "2026-12-12T14:19:39.689868+00:00"
+    },
+    {
+      "id": "taptotest-bbogles",
+      "name": "TAPtoTEST – 뽀글스",
+      "image_path": "media/images/taptotest-bbogles.png",
+      "video_path": "media/videos/taptotest-bbogles.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-bbogles.jpg",
+      "aspect": 1.0,
+      "mind_index": 53,
+      "created_at": "2026-12-12T14:19:39.689868+00:00"
+    },
+    {
+      "id": "taptotest-hapee",
+      "name": "TAPtoTEST – 해피",
+      "image_path": "media/images/taptotest-hapee.png",
+      "video_path": "media/videos/taptotest-hapee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-hapee.jpg",
+      "aspect": 1.0,
+      "mind_index": 54,
+      "created_at": "2026-12-12T14:19:39.689868+00:00"
     }
   ]
 }
