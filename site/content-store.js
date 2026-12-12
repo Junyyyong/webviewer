@@ -15,6 +15,7 @@ export function validateManifest(m) {
     if (!r.id || ids.has(r.id) || typeof r.name !== 'string' && r.name !== null || !Number.isFinite(r.aspect) || r.aspect <= 0) throw new Error('도판 정보가 잘못되었습니다.');
     ids.add(r.id); safePath(r.image_path); safePath(r.video_path);
     if(r.thumbnail_path) safePath(r.thumbnail_path);
+    if(r.recognition_group !== undefined && (typeof r.recognition_group !== 'string' || !/^[a-z0-9-]{1,80}$/.test(r.recognition_group))) throw new Error('도판 인식 그룹 이름을 확인하세요.');
     if (r.mind_index !== null) {
       if (!Number.isInteger(r.mind_index) || r.mind_index < 0 || indices.has(r.mind_index)) throw new Error('도판 인식 순서가 중복되거나 잘못되었습니다.');
       indices.add(r.mind_index);

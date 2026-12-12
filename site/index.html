@@ -337,7 +337,10 @@
         const scene = $("#scene-root a-scene");
         scene.addEventListener('arReady', () => {
           const index=selectedTarget(rows,selected);
-          scene.systems['mindar-image-system'].switchTarget(index);
+          const ar = scene.systems['mindar-image-system'];
+          const entries = rows.filter(r => r.recognition_group).map(r => [r.mind_index, r.recognition_group]);
+          ar.controller.worker.postMessage({type:'setMatchGroups', entries});
+          ar.switchTarget(index);
           $("#splash").style.display='none';document.body.classList.add('started');
         });
         scene.addEventListener('arError', e => {

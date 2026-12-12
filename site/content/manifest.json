@@ -1,14 +1,15 @@
 {
   "version": 1,
-  "published_at": "2026-12-12T14:19:39.689868+00:00",
+  "published_at": "2026-12-12T14:40:35.645846+00:00",
   "mind_path": null,
   "mind_parts": [
-    "media/targets-394cfb6e7e61ef18268a.mindpart",
+    "media/targets-eb1c29ced88c9ca0a17c.mindpart",
     "media/targets-570f44b4c7053cbbe0da.mindpart",
     "media/targets-original-1.mindpart",
-    "media/targets-e5f306f8410a9f6408e0.mindpart"
+    "media/targets-e5f306f8410a9f6408e0.mindpart",
+    "media/targets-03b6394b7e0f9e5064a5.mindpart"
   ],
-  "mind_sha256": "f2f32c5bfbcd09908db45861bb319166d28054c57f942e48d3e78f72ac14ed06",
+  "mind_sha256": "17043c2668587fe8e4cd46249b2c8aa84ec5806b774c938a200ff7d4b7e10e8f",
   "targets": [
     {
       "id": "a46a57ca-530f-4832-8e39-d3dc6ff76125",
@@ -528,7 +529,8 @@
       "aspect": 1,
       "mind_index": 51,
       "created_at": "2026-12-12T14:12:22.216815+00:00",
-      "thumbnail_path": "media/thumbnails/taptoten-not-bad.jpg"
+      "thumbnail_path": "media/thumbnails/taptoten-not-bad.jpg",
+      "recognition_group": "game-reactions"
     },
     {
       "id": "taptotest-try-again",
@@ -538,7 +540,8 @@
       "thumbnail_path": "media/thumbnails/taptotest-try-again.jpg",
       "aspect": 1.0,
       "mind_index": 52,
-      "created_at": "2026-12-12T14:19:39.689868+00:00"
+      "created_at": "2026-12-12T14:19:39.689868+00:00",
+      "recognition_group": "game-reactions"
     },
     {
       "id": "taptotest-bbogles",
@@ -548,7 +551,8 @@
       "thumbnail_path": "media/thumbnails/taptotest-bbogles.jpg",
       "aspect": 1.0,
       "mind_index": 53,
-      "created_at": "2026-12-12T14:19:39.689868+00:00"
+      "created_at": "2026-12-12T14:19:39.689868+00:00",
+      "recognition_group": "game-reactions"
     },
     {
       "id": "taptotest-hapee",
@@ -558,7 +562,239 @@
       "thumbnail_path": "media/thumbnails/taptotest-hapee.jpg",
       "aspect": 1.0,
       "mind_index": 54,
-      "created_at": "2026-12-12T14:19:39.689868+00:00"
+      "created_at": "2026-12-12T14:19:39.689868+00:00",
+      "recognition_group": "game-reactions"
+    },
+    {
+      "id": "taptoten-screen-not-bad",
+      "name": "TAPtoTEN · NOT BAD! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-not-bad.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-not-bad.jpg",
+      "video_path": "media/videos/taptoten-not-bad.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 55,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptoten-screen-good-try",
+      "name": "TAPtoTEN · GOOD TRY! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-good-try.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-good-try.jpg",
+      "video_path": "media/videos/taptoten-screen-good-try.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 56,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptoten-screen-great",
+      "name": "TAPtoTEN · GREAT! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-great.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-great.jpg",
+      "video_path": "media/videos/taptoten-screen-great.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 57,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptoten-screen-amazing",
+      "name": "TAPtoTEN · AMAZING! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-amazing.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-amazing.jpg",
+      "video_path": "media/videos/taptoten-screen-amazing.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 58,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptoten-screen-unbelievable",
+      "name": "TAPtoTEN · UNBELIEVABLE!! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-unbelievable.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-unbelievable.jpg",
+      "video_path": "media/videos/taptoten-screen-unbelievable.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 59,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptoten-screen-oh-my-god",
+      "name": "TAPtoTEN · OH MY GOD~! (게임 화면)",
+      "image_path": "media/images/taptoten-screen-oh-my-god.png",
+      "thumbnail_path": "media/thumbnails/taptoten-screen-oh-my-god.jpg",
+      "video_path": "media/videos/taptoten-screen-oh-my-god.mp4",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 60,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-try-again",
+      "name": "TAPtoTEST · TRY AGAIN (게임 화면)",
+      "image_path": "media/images/taptotest-screen-try-again.png",
+      "video_path": "media/videos/taptotest-try-again.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-try-again.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 61,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-bbogles",
+      "name": "TAPtoTEST · 뽀글스 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-bbogles.png",
+      "video_path": "media/videos/taptotest-bbogles.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-bbogles.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 62,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-pinopan",
+      "name": "TAPtoTEST · 피노팬 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-pinopan.png",
+      "video_path": "media/videos/taptoten-screen-amazing.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-pinopan.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 63,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-tapee",
+      "name": "TAPtoTEST · 태피 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-tapee.png",
+      "video_path": "media/videos/taptotest-screen-tapee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-tapee.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 64,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-hooopee",
+      "name": "TAPtoTEST · 후피 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-hooopee.png",
+      "video_path": "media/videos/taptotest-screen-hooopee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-hooopee.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 65,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-hapee",
+      "name": "TAPtoTEST · 해피 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-hapee.png",
+      "video_path": "media/videos/taptotest-screen-hapee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-hapee.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 66,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-zapee",
+      "name": "TAPtoTEST · 재피 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-zapee.png",
+      "video_path": "media/videos/taptotest-screen-zapee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-zapee.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 67,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-tepee",
+      "name": "TAPtoTEST · 티피 (게임 화면)",
+      "image_path": "media/images/taptotest-screen-tepee.png",
+      "video_path": "media/videos/taptotest-screen-tepee.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-tepee.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 68,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotest-screen-oh-my-god",
+      "name": "TAPtoTEST · OH MY GOD (게임 화면)",
+      "image_path": "media/images/taptotest-screen-oh-my-god.png",
+      "video_path": "media/videos/taptotest-screen-oh-my-god.mp4",
+      "thumbnail_path": "media/thumbnails/taptotest-screen-oh-my-god.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 69,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-not-bad",
+      "name": "TAPtoTALK · NOT BAD (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-not-bad.png",
+      "video_path": "media/videos/taptotest-try-again.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-not-bad.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 70,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-good-try",
+      "name": "TAPtoTALK · GOOD TRY (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-good-try.png",
+      "video_path": "media/videos/taptotalk-screen-good-try.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-good-try.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 71,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-great",
+      "name": "TAPtoTALK · GREAT! (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-great.png",
+      "video_path": "media/videos/taptotalk-screen-great.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-great.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 72,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-amazing",
+      "name": "TAPtoTALK · AMAZING! (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-amazing.png",
+      "video_path": "media/videos/taptotalk-screen-amazing.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-amazing.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 73,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-unbelievable",
+      "name": "TAPtoTALK · UNBELIEVABLE!! (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-unbelievable.png",
+      "video_path": "media/videos/taptotalk-screen-unbelievable.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-unbelievable.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 74,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
+    },
+    {
+      "id": "taptotalk-screen-oh-my-god",
+      "name": "TAPtoTALK · OH MY GOD~! (게임 화면)",
+      "image_path": "media/images/taptotalk-screen-oh-my-god.png",
+      "video_path": "media/videos/taptotest-screen-oh-my-god.mp4",
+      "thumbnail_path": "media/thumbnails/taptotalk-screen-oh-my-god.jpg",
+      "aspect": 2.164102564102564,
+      "recognition_group": "game-reactions",
+      "mind_index": 75,
+      "created_at": "2026-12-12T14:40:35.645846+00:00"
     }
   ]
 }
